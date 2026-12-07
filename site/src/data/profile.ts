@@ -105,7 +105,7 @@ export const CHAPTERS = [
     tab: "Infrastructure",
     kicker: "The work behind the apps",
     title: "A notification system I can reuse across my products.",
-    body: "I built NotifyX to stop rebuilding notification infrastructure in every app. One API brings together providers, workers, scheduling and delivery history, with a dashboard and SDKs for integrating products. I use it across my own projects and made it open source so other teams can adapt it.",
+    body: "I built NotifyX to stop rebuilding notification infrastructure in every app. I put a Facade in front of the providers, workers, scheduling and delivery history, so an app can use them through one API. I built a dashboard and SDKs for the apps that use it. I use it across my own projects and made it open source so other teams can adapt it.",
     open: { label: "Read the NotifyX story", node: "notifyx" },
     notes: [
       { title: "NotifyX", text: "Four providers behind one system: FCM, APNS, HMS and Web Push." },

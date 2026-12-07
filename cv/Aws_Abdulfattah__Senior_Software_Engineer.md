@@ -66,7 +66,7 @@ August 2022 - August 2023 | Anbar, Iraq
 ## Education and Professional Development
 **Turing College | Certificate in AI Engineering | 2026**
 Capstone: Maaahr, an interview-practice platform extended with the OpenAI Realtime API for Arabic and English voice interviews.
-**University of Ljubljana | Erasmus Exchange, MSc Information Management | 2020 - 2021**
+**University of Ljubljana | Graduate studies, Information Management | 2020 - 2021**
 Coursework and thesis completed remotely; degree not conferred. Thesis research became HAWSR.
 **University of Technology, Baghdad | BSc Architectural Engineering | 2012 - 2017**
 

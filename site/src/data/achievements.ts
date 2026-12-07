@@ -110,7 +110,7 @@ export const ACHIEVEMENTS: Achievement[] = [
   {
     id: "ljubljana",
     kind: "study",
-    title: "Erasmus exchange, MSc Information Management",
+    title: "Graduate studies, Information Management",
     detail: "University of Ljubljana",
     note: "HAWSR grew out of my thesis work there.",
     meta: "2020 to 2021",

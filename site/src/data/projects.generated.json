@@ -70,12 +70,12 @@
    },
    {
     "heading": "Building the team and how we work",
-    "body": "I built the technical team first. Over the following year, that gave us the people to rebuild the dashboard and app, introduce new features and eventually replace the backend. I still work in the code, but leading the team also means giving people enough context to own their part of the product.\n\nAcross this work, I introduced CI/CD and separate development, testing and production environments on Dokploy. Changes go through testing and review before release. Translation and configuration checks are automated, so the same issues do not depend on someone remembering to look for them every time. Monitoring and backups are part of the setup too.\n\nI keep product requirements, technical overviews and release instructions with the work. Larger features get a review that challenges the assumptions before we ship them."
+    "body": "I built the technical team first. Over the following year, that gave us the people to rebuild the dashboard and app, introduce new features and eventually replace the backend. I still work in the code, and part of leading the team is giving people the context to own their part of the product.\n\nI set up CI/CD and separate development, testing and production environments on Dokploy. Changes go through testing and review before release. I automated translation and configuration checks so they run without relying on someone's memory. I also set up monitoring and backups.\n\nI keep the requirements, technical overviews and release instructions with the work. For larger features, we review the assumptions before we ship."
    },
    {
     "heading": "A dashboard for the people using it",
     "lede": "An English template was the wrong starting point for a team working in Arabic.",
-    "body": "After building the team, I rebuilt the dashboard. The first version used a purchased React admin template. It was English only, and the home screen showed three visitor counters. Venue owners and the operations team worked in Arabic every day, so I rebuilt it from the ground up with React 19, TypeScript, TanStack, shadcn/ui and Tailwind, using a right to left layout from the start.\n\nI added search, filters, exports and settlement reports around the work the team actually does. We use the Arabic labels in our requirements too, so the engineers and operators can discuss the same task in the same words.",
+    "body": "After building the team, I rebuilt the dashboard from the ground up. The purchased React admin template was English only, and its home screen showed three visitor counters. Venue owners and the operations team worked in Arabic every day, so I started with a right-to-left layout and built it with React 19, TypeScript, TanStack, shadcn/ui and Tailwind.\n\nI added search, filters, exports and settlement reports around the work people do in the dashboard. We use the same Arabic labels in the requirements, which lets engineers and operators talk about each task in the same words.",
     "pairs": [
      {
       "title": "Signing in",
@@ -182,7 +182,7 @@
    },
    {
     "heading": "Changing the business model before the UI",
-    "body": "Entry passes had limited the sports, venues and prices Cardy could support, so we decided to change the business model to prepaid points and monthly memberships. Members would be able to pay for individual visits across partner venues or choose a monthly plan for one venue.\n\nMembers already knew their way around the old interface, even with its problems. From previous experience, I knew that changing the business model and the interface at the same time would ask them to learn too much at once. I brought that experience to Cardy, and we introduced the new model and its features in the familiar interface first.\n\nPayments needed attention too. Before I joined, they were cash only. I brought the gateways behind one payment layer so the app uses the same flow regardless of the provider. The backend checks payment confirmation and repeated requests before crediting points, because a retry must not add the same points twice.\n\nAlongside the product changes, I stabilised the inherited system and moved Cardy to hosting that worked on Iraqi networks, resolving the DNS/CDN problem that had led people to be told to install a VPN."
+    "body": "Entry passes limited the sports, venues and prices Cardy could support. We decided to replace them with prepaid points for individual visits across partner venues and monthly plans for one venue.\n\nMembers already knew their way around the old interface, even with its problems. From previous experience, I knew that changing the business model and the interface together would ask them to learn too much at once. We introduced the new model and its features in the familiar app first.\n\nPayments had been cash only. I used the Adapter pattern to put the gateways behind one payment layer, so the app follows the same flow whichever provider handles the payment. The backend checks that the payment is confirmed and that the request hasn't already been processed before crediting points. That keeps a retry from adding the same points twice.\n\nI also stabilised the inherited system and moved Cardy to hosting that worked on Iraqi networks. That resolved the DNS/CDN problem that had led people to be told to install a VPN."
    },
    {
     "heading": "Rebuilding the app with familiar features",
@@ -270,7 +270,7 @@
    {
     "heading": "From PHP and MySQL to Bun and PostgreSQL",
     "lede": "I had to migrate an awful backend and database structure.",
-    "body": "The backend rebuild came last, after the team, dashboard and app. I moved it from PHP and MySQL to Bun and PostgreSQL, but wanted more than a change of language. Before writing the replacement, I documented the data model, migration steps, risks and a way back if the change did not go as planned. The existing app was still in use, so I rebuilt one area at a time.\n\nI captured sanitised examples from the Laravel API and built a tool that sent the same request to both backends. It compared the response status, structure, types and side effects. That gave me a concrete way to decide whether each area was ready, including the awkward cases a rewrite can easily miss.\n\nThe data migration had its own checks. Row totals, points and balances had to reconcile before a run counted as complete. I rehearsed the migration and wrote down the release and rollback steps, so moving to the new backend was something we could review and repeat.",
+    "body": "The backend came last, after the team, dashboard and app. Before I started replacing PHP and MySQL with Bun and PostgreSQL, I documented the data model, migration steps, risks and rollback plan. The app was still in use, so I rebuilt one area at a time.\n\nI captured sanitised examples from the Laravel API and built a tool that replayed the same request against both backends. I compared status, response structure, types and side effects. That let me check whether each area was ready and catch the awkward cases a rewrite can easily miss.\n\nI gave the data migration its own checks. A run counted as complete when the row totals, points and balances reconciled. I rehearsed the migration and wrote down the release and rollback steps so the team could review and repeat them.",
     "items": [
      {
       "title": "Test the behaviour that matters",
@@ -520,7 +520,7 @@
   "sections": [
    {
     "heading": "My part in the work",
-    "body": "Across projects, I worked with the business team to shape requirements, then agreed the technical approach with my manager, a solution architect. I collaborated with UI/UX, backend, DevOps and information security teams to carry the work forward. I also worked with the Alipay team at Ant Group and Qi's international teams in Germany and India, including payment work aligned with ISO 8583 and secure application development guided by ISO/IEC 27034.\n\nThat work spanned Tasdid+, Tasdid Merchant, Jabi+, Basmayah, Qi Hawala and other products. My contribution differed by project: I started Tasdid+ from an empty template using the design team's work, built Basmayah's front end in three days from a teammate's designs and UX specification, and developed features in Jabi+ and Tasdid Merchant. On Qi Hawala, I set up the foundation while a teammate built most of the screens. These were team efforts; each story below describes the part I owned."
+    "body": "I worked with the business team to shape requirements and agreed the technical approach with my manager, a solution architect. I worked with UI/UX, backend, DevOps and information security to deliver the services. I also worked with the Alipay team at Ant Group and Qi's international teams in Germany and India, including payment work aligned with ISO 8583 and secure application development guided by ISO/IEC 27034.\n\nMy part depended on the project. I built Tasdid+ from an empty template using the design team's work, and built Basmayah's front end in three days from a teammate's designs and UX specification. I developed features for Jabi+ and Tasdid Merchant. On Qi Hawala, I set up the foundation while a teammate built most of the screens. Each of these projects was a team effort, and each story below describes the part I owned."
    }
   ]
  },
@@ -563,17 +563,17 @@
    },
    {
     "heading": "Making a large family tree usable",
-    "body": "A tree is useful only if people can find their way around it. I built a canvas with pan, zoom and collapsible branches, using Shopify's React Native Skia to draw the connections and render only what's in view. There is also a card view and search for someone who wants to find a person without exploring the whole diagram.\n\nAdding a relative opens an editor for their name, relationship, life dates, photos and story. Quick additions help a family grow the tree gradually, and an offline queue keeps edits made without a connection. Relatives can propose changes, which the owner reviews before accepting them. The tree can be shared without giving everyone the same editing access."
+    "body": "I built a canvas people could pan and zoom to find their way around a large family tree, with branches they could collapse as needed. I used Shopify's React Native Skia to draw the connections and render only what's in view. For a quicker lookup, I added search and a card view.\n\nThe editor gives each relative a place for their name, relationship, life dates, photos and story. Quick additions make it easier to build the tree over time, and an offline queue keeps edits made without a connection. Relatives can propose changes for the owner to review, so a family can share the tree and keep control of who edits it."
    },
    {
     "heading": "Bringing an old paper tree into the app",
     "lede": "The AI Tree Builder reads a photograph, but the family still checks the result.",
-    "body": "Asking a family to type out a tree they already have on paper creates a lot of repeated work. I built an import flow where they photograph the chart and tap its root. The backend uses OpenAI vision to read names and notes, map the relationships and reconstruct a draft tree.\n\nOne pass is not enough to trust the result. A separate review looks for missed people and branches, and server checks catch broken links and cycles before the draft reaches the app. Uncertain names and relationships stay marked for review. AI helps with the transcription, while the family remains responsible for deciding what is correct."
+    "body": "I wanted families to be able to start with the tree they already had on paper. They photograph the chart and tap its root. I used Pipes and Filters to turn that photo into a draft in stages. OpenAI vision reads the names and notes and maps the relationships into a tree. A separate review looks for missed people and branches, and the server checks the draft for broken links and cycles before it reaches the app.\n\nI leave uncertain names and relationships marked in the draft so the family can check them. The family has the final say on what belongs in the tree."
    },
    {
     "heading": "Turning the tree into a poster",
     "lede": "The mobile app collects the order. The dashboard is where I prepare the artwork.",
-    "body": "The print flow lets a customer choose the size, frame, copies and recipients, then follow the order from preview to delivery. Behind that flow, I built an Arabic dashboard and a poster editor that works in centimetres. The tree, frame, background, QR code and notes all belong to the same layout.\n\nThe editor can draw the family as branches and leaves, concentric rings or cards connected from top to bottom. I added generated variations, alignment tools, clash warnings, undo and redo, and saved snapshots so a layout can be worked on without losing earlier decisions. It exports SVG, HTML, PDF and PNG, and sends a watermarked preview to the customer's app.\n\nNothing goes to print before the customer accepts the preview and the first payment is confirmed. Each order keeps its approved artwork, including for a reprint. Version checks prevent a stale save from overwriting a newer layout, and the dashboard offers only the action that belongs to the order's current stage."
+    "body": "A customer chooses the size, frame, copies and recipients, then follows the order from preview to delivery. I built an Arabic dashboard with a poster editor that works in centimetres. The tree, frame, background, QR code and notes are all part of the layout.\n\nThe editor can draw the tree as branches and leaves, concentric rings or cards connected from top to bottom. I added generated variations, alignment tools and clash warnings. I used the Memento pattern to save snapshots of a layout, alongside undo and redo, so I can try a variation and keep an earlier layout to come back to. The editor exports SVG, HTML, PDF and PNG and sends a watermarked preview to the customer's app.\n\nThe order goes to print after the customer accepts the preview and the first payment is confirmed. The order keeps the approved artwork for any reprint. Version checks protect newer layouts from stale saves, and the dashboard offers the action that fits the order's current stage."
    },
    {
     "heading": "Keeping the app and the business connected",
@@ -947,11 +947,11 @@
    },
    {
     "heading": "Building the reusable part",
-    "body": "I built the API, queue, workers and scheduler with Node.js, BullMQ, Redis, PostgreSQL and Prisma. FCM, APNS, HMS and Web Push sit behind the same API, so each app doesn't need its own implementation for every provider. I also wrote SDKs for web, Flutter and React Native.\n\nImmediate messages and scheduled campaigns use the same delivery pipeline. That let me keep the repeated infrastructure in NotifyX rather than adding a separate worker and scheduler to each product."
+    "body": "I built the API, queue, workers and scheduler with Node.js, BullMQ, Redis, PostgreSQL and Prisma. I used the Adapter pattern to bring FCM, APNS, HMS and Web Push behind the same interface, and exposed that through an API Facade. Each app calls one API, and the provider details stay in NotifyX. I also wrote SDKs for web, Flutter and React Native.\n\nImmediate messages and scheduled campaigns go through the same delivery pipeline. That lets me keep the worker and scheduler in NotifyX and reuse them every time I add notifications to a product."
    },
    {
     "heading": "Making delivery visible",
-    "body": "Sending a message is only part of the work. A provider can time out, a device token can become invalid, or a worker can stop during a job. I added retries with backoff, removal of invalid tokens and a place to inspect permanent failures. Delivery states stay in PostgreSQL, and the React dashboard makes them visible without searching through logs.\n\nThe dashboard also brings together message composition, campaigns, reusable templates and application configuration. These are the tools I need around the delivery system to keep using it across different apps."
+    "body": "A provider can time out, a device token can become invalid, or a worker can stop during a job. I added retry with backoff to space out repeated attempts, cleanup for invalid tokens and a place where I can inspect permanent failures. I keep delivery states in PostgreSQL and show them in the React dashboard, so I can see what happened without digging through logs.\n\nI also use the dashboard to compose messages, manage campaigns and templates, and configure the apps that share NotifyX."
    },
    {
     "heading": "What it became",
@@ -1108,7 +1108,7 @@
    },
    {
     "heading": "Connecting the work behind the chat",
-    "body": "A useful listing needed more than a single model response. I connected background removal, relighting and AI try-on with descriptions, price estimates and moderation. The original workflow ran in n8n, with GPT and Gemini handling the content, pricing and moderation work.\n\nI split processing into stages so I could check the result, retry a failed step and improve it without starting the whole request again. The bot also had to remember where each seller was in the conversation. Receiving a new photo, waiting for a result and managing an existing listing needed different responses.",
+    "body": "A useful listing took several steps. I built the first workflow in n8n, connecting background removal, relighting and AI try-on with descriptions, price estimates and moderation. GPT and Gemini handled the content, pricing and moderation.\n\nI wanted to see the result of each step and be able to retry or improve it on its own. The bot also needed to remember where a seller was in the chat. A new photo, a request that was still processing and an existing listing each called for a different response.",
     "items": [
      {
       "title": "Prepare the product image",
@@ -1126,7 +1126,7 @@
    },
    {
     "heading": "From n8n to a complete backend",
-    "body": "The next step was moving the proven n8n workflow into a complete backend that could handle the full product. It took a seller from a Telegram conversation through image cleanup, AI generated content and pricing, moderation, payment and a published storefront listing.\n\nI built it with grammY, Bun and Express, backed by PostgreSQL, Redis and BullMQ. I separated conversation state, photo processing, payments and search into stages, so I could retry or improve one part without restarting the whole request.\n\nModel routing, batching, caching and fallback providers helped keep paid API costs manageable and gave sellers a clear outcome when a service failed."
+    "body": "Once the n8n workflow was working, I moved it into a backend I could use for the whole product. I built it with grammY, Bun and Express, backed by PostgreSQL, Redis and BullMQ. It took a seller from the Telegram conversation through image cleanup, AI-generated content and pricing, moderation and payment to a published listing.\n\nI used Pipes and Filters to keep that processing in stages. Once a photo had been cleaned up, the next stage could use the result. If a later step failed, I could retry it without starting the seller's request again. I kept conversation state, photo processing, payments and search separate so I could work on each part on its own.\n\nI also added model routing, batching, caching and fallback providers to keep paid API costs manageable and give sellers a clear outcome when a service failed."
    },
    {
     "heading": "Giving the listings a home",
@@ -1441,7 +1441,7 @@
    {
     "heading": "The thesis: sharing Revit information",
     "lede": "I wanted every project stakeholder to see the same 3D information and follow changes in the cloud.",
-    "body": "I was working as an architect and learning to code when I began my Erasmus Mundus master's thesis in Ljubljana. The thesis explored an automation that sent 3D models from Revit to a cloud platform, where all stakeholders could share project information and track construction changes. That was the original HAWSR idea. It addressed a real coordination problem, but it was not the product the market was ready to buy."
+    "body": "I was working as an architect and learning to code when I began my master's thesis in Ljubljana. The thesis explored an automation that sent 3D models from Revit to a cloud platform, where all stakeholders could share project information and track construction changes. That was the original HAWSR idea. It addressed a real coordination problem, but it was not the product the market was ready to buy."
    },
    {
     "heading": "The pivot to property tours",
@@ -1456,7 +1456,7 @@
    {
     "heading": "Rebuilding the product as I learned",
     "lede": "The pivot changed the audience and meant rebuilding the stack around the viewer.",
-    "body": "I carried the Revit model pipeline forward, then learned by doing as I rebuilt the product for interactive property tours. I moved the viewer to React Three Fiber and added room navigation, floor-plan and dollhouse views, measurement tools and annotations. A Django backend stored projects and tours and delivered model assets to the browser. I also explored 360-degree capture, but kept it as research until the quality and business case were ready."
+    "body": "I kept the Revit model pipeline when I rebuilt HAWSR for interactive property tours. I moved the viewer to React Three Fiber and built room navigation, floor-plan and dollhouse views, measurements and annotations. I used Django to store projects and tours and deliver model assets to the browser. I explored 360-degree capture too and kept it in research until the quality and business case were ready."
    },
    {
     "heading": "A first year with real demand",
@@ -1812,11 +1812,11 @@
    {
     "heading": "Making voice feel like a conversation",
     "lede": "Voice practice should feel like a real exchange.",
-    "body": "I shaped the interview so candidates could focus on their answers, not the screen. Clear cues show when the interviewer is speaking and when it is their turn. A pause to think still feels like part of the conversation, and the exchange keeps its rhythm from the first question to the last.",
+    "body": "I wanted candidates to think about their answers and know when it was their turn. I added cues for when the interviewer is speaking and when the candidate can answer. There is room to pause and think, so the exchange can keep its rhythm from the first question to the last.",
     "items": [
      {
       "title": "The same path to feedback",
-      "text": "I saved the interviewer's transcript as a question and the candidate's transcript as an answer. Text and voice sessions could then use the same feedback flow, result page and email."
+      "text": "I adapted voice sessions to the text format by saving the interviewer's transcript as a question and the candidate's as an answer. That gave voice interviews the same question and answer format as text interviews, so both could use the same feedback flow, result page and email."
      }
     ]
    },
@@ -2380,8 +2380,8 @@
    {
     "heading": "What I built",
     "bullets": [
-     "The mini-app itself. Since February 2026, I have written its routing, state, API layer and pages. About 80% of its commits are mine; the UI design came from Qi's design team.",
-     "Bill lookup and payment: categories, billers and services, subscription lookup, due bills on the home screen, SuperQi tradePay, and a confirm callback so a bill is never charged twice.",
+     "I built the mini-app using designs from the Qi design team. Since February 2026, I've written its routing, state, API layer and pages. About 80% of its commits are mine.",
+     "I built bill lookup and payment around categories, billers and services, with subscription lookup and due bills on the home screen. I wired in SuperQi tradePay and added a confirmation callback to guard against charging the same bill twice.",
      "Payment security: safeguards to reduce fraud and prevent payments from being applied to the wrong bill or charged twice.",
      "Receipts: a payment receipt with a QR code rendered on the phone, saved to Tasdid and shareable from the app.",
      "Partner deeplinks: any mini-app inside SuperQi can open Tasdid+ on a specific account with a qicardwallet:// link. The parameters survive the container's re-encoding, the partner is verified server-side, and after payment a countdown sends the user back. I wrote the onboarding guide partners integrate against.",
@@ -2774,11 +2774,11 @@
    },
    {
     "heading": "Making the sales details useful",
-    "body": "I built the weekly sales view to open on today, with day tabs for the rest of the week. Each transaction brings its amount, commission, time and status together. For a closer look, I worked on the monthly ledger with date ranges, filters and totals, so a merchant can narrow the list to the entries they need.\n\nStatements needed their own experience too. I built the pages for choosing a period, requesting a statement and returning to the generated files. A file may still be preparing, or the phone may be unable to open it. Those states have plain Arabic messages, so the page explains what happened alongside the download action."
+    "body": "I built weekly sales to open on today, with tabs for the other days. Each transaction shows its amount, commission, time and status. I worked on the monthly ledger's date ranges, filters and totals so merchants can narrow the list to the entries they're looking for.\n\nI built the pages to choose a statement period, request the file and come back to find it. When a file is still being prepared or the phone can't open it, the page explains what happened in Arabic beside the download action."
    },
    {
     "heading": "Taking Salary beyond a pay button",
-    "body": "Salary was a larger piece of the work. I built the employee roster, profiles and salary details, including a base amount, allowances and deductions. Merchants can find employees by name or job title and choose the people they want to pay.\n\nBefore confirming, the page brings the employee count and total together. I used a swipe for the final payment action, giving that step a deliberate confirmation. The interface also shows payment status, including when a payment needs attention.\n\nThe work continues after the payment. I built payroll records that open into each employee's result, with a reason when a payment did not go through. Each salary statement shows the base salary, allowances, deductions and net amount, with a downloadable copy. Keeping those details connected was a substantial part of my contribution."
+    "body": "I built the employee roster, profiles and salary details, including base pay, allowances and deductions. Merchants can find employees by name or job title and choose who to pay.\n\nI show the employee count and total before asking the merchant to confirm. I used a swipe for the final payment action to give that step a deliberate confirmation. The interface then shows the payment status and makes it clear when a payment needs attention.\n\nI also built payroll records that open into each employee's result, including the reason if their payment failed. Each salary statement shows base pay, allowances, deductions and net pay, with a copy the merchant can download."
    }
   ],
   "shots": [
@@ -3007,7 +3007,7 @@
    },
    {
     "heading": "Changes across pages",
-    "body": "The same detail view appeared on a search page and inside a dialog. I moved it into one component used by both, so a fix could reach both places.\n\nI also added search filters and a reset button, and kept the table's action column visible while the rest of the table scrolled."
+    "body": "I moved the detail view shared by search and a dialog into one Angular component, so a fix could reach both places. I also added search filters and a reset action and kept the table's action column visible while staff scrolled across the rest of the table."
    },
    {
     "heading": "Bringing the dashboard to English",
@@ -3044,7 +3044,7 @@
    },
    {
     "heading": "My part in the merchant experience",
-    "body": "I worked on Tasdid Merchant from December 2024 to February 2025 as a Software Engineer on the Billing Team. My changes covered provider lookup, the account number step and payment feedback.\n\nThe governorate needs to carry through to the provider list. I worked on that filtering so merchants saw the providers available in the location they chose. I also kept the provider's name visible on the account number screen, so the merchant could see which provider they were looking up a bill for.\n\nA payment still processing shouldn't look like a failed payment. I worked on separate Arabic messages for paid, processing and failed results, and on showing an error when a payment couldn't start. The point was to give the merchant a useful answer at each of those stops."
+    "body": "I worked on Tasdid Merchant from December 2024 to February 2025 as a Software Engineer on the Billing Team. I focused on provider lookup, the account number screen and payment feedback.\n\nI worked on filtering the provider list by the merchant's selected governorate and kept the provider name visible on the account number screen. That gives the merchant a chance to confirm who they're looking up the bill for.\n\nI worked on separate Arabic messages for paid, processing and failed payments, plus an error for payments that couldn't start. I wanted the merchant to be able to tell whether a payment was still going through or needed attention."
    },
    {
     "heading": "Supporting the work before release",
@@ -3189,7 +3189,7 @@
    },
    {
     "heading": "Designing a careful transfer flow",
-    "body": "I built the transfer journey around the choices people need to make before sending money. They select a Qi account, enter the recipient's bank details, then review the amount and fee before confirming. A receipt records the outcome, and transfer history helps them find earlier transactions.\n\nI kept the balance hidden until someone chooses to reveal it. I also kept the form options separate from the screen components, so the available choices could change without rebuilding the flow."
+    "body": "I set up the foundation and data layer for the transfer flow while a teammate built most of the screens. The flow takes someone from choosing a Qi account and entering the recipient's bank details to checking the amount and fee before confirming. They get a receipt and can find the transfer again in their history.\n\nI kept the balance hidden until someone chooses to reveal it. I also kept the form options separate from the screen components so the choices could change without rebuilding the flow."
    }
   ],
   "shots": [
@@ -3276,11 +3276,11 @@
    },
    {
     "heading": "Making the result clear",
-    "body": "A payment result could be successful, pending or failed, and each needed a clear response. I kept a failed payment's invoice in view so the customer could try again. A pending payment stayed pending on screen, rather than being presented as a completed one.\n\nI built the receipts and wrote the PDF receipt templates in all three languages, so customers could keep or share a record of their payment. I also added payment history, named favorites and bulk payments. A saved bill could be found again next month, and when several bills were paid together, the summary showed a separate result for each one."
+    "body": "I gave successful, pending and failed payments their own responses. If a payment fails, I keep the invoice on screen so the customer can try again. If it's pending, the screen tells them it's still pending.\n\nI built the receipts and wrote the PDF templates in all three languages so customers could keep or share a record. I also added payment history, named favorites and bulk payments. Customers can find a saved bill again next month and see a separate result for each bill they pay in a batch."
    },
    {
     "heading": "Carrying three languages through the whole app",
-    "body": "Kurdish, Arabic and English needed to work from the opening screen through to the receipt and help pages. I carried the language choice through the mini-app, with right to left layouts for Arabic and Sorani Kurdish and a separate typeface for Kurdish.\n\nI also supported Arabic-Indic digits in the account field, so customers could enter an account number using the digits they normally type. The language work covered those smaller interactions as well as the text itself."
+    "body": "I carried Kurdish, Arabic and English from the opening screen through to receipts and help pages. I built right-to-left layouts for Arabic and Sorani Kurdish and used a separate typeface for Kurdish.\n\nI also made the account field accept Arabic-Indic digits so customers could type an account number the way they normally would."
    },
    {
     "heading": "A second interface for staff",
@@ -3549,11 +3549,11 @@
    },
    {
     "heading": "Building around the application",
-    "body": "I divided the application into steps for personal information, documents, a guarantor and a final review. People could save a draft and return to where they left off, while the review screen brought everything together before they sent it.\n\nDocument attachments needed more than an upload button. I built previews and feedback for each attachment, including a way to retry a failed upload without picking the file again. The progress screens then explained where an application stood and when the applicant needed to do something, such as replace a document.\n\nThe whole interface was built for Arabic. I paid attention to the reading order, form layouts and the way numbers sit inside right to left text, so a phone number or reference would still read correctly."
+    "body": "I built the application around personal information, documents, a guarantor and a final review. Applicants can save a draft, come back where they left off and check everything together before sending it.\n\nFor each attachment, I added a preview and upload feedback. If an upload fails, applicants can retry it with the file they already picked. The progress screens show where the application stands and when the applicant needs to do something, like replace a document.\n\nI built the interface for Arabic from the start. I paid attention to reading order and form layout, including how phone numbers and references read inside right-to-left text."
    },
    {
     "heading": "How I worked within three days",
-    "body": "The design work was already in place, which let me spend those three days on implementation. I started with the pieces that would appear across the app, including form fields, document cards, navigation and status views. Reusing them gave me a consistent way to build the remaining screens.\n\nI also built with fictional sample data, so I could open the different screens and review their states without waiting for the backend or using customer information. That kept the interface work moving while I checked how the forms, feedback and navigation fit together.\n\nI used Svelte because its small JavaScript payload suits a mini-app running inside SuperQi."
+    "body": "The design and specification were ready, so I spent those three days on implementation. I started with the pieces I could share across screens, including form fields, document cards, navigation and status views. That gave me a consistent way to build the rest.\n\nI used fictional sample data to open the screens in different states and check how the forms, navigation and feedback fit together without waiting for the backend.\n\nI used Svelte because its small JavaScript payload suited a mini-app running inside SuperQi."
    },
    {
     "heading": "What I completed",

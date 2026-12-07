@@ -62,4 +62,8 @@ ${await shareTags(target)}
 // Keep downloads linked from the previous site available at their existing URLs.
 await cp(join(site, "..", "cv"), join(output, "cv"), { recursive: true });
 await cp(join(site, "..", "downloads"), join(output, "downloads"), { recursive: true });
+// Earlier role-specific CV PDFs were retired; their URLs (sent in past applications) serve the current CV.
+for (const role of ["AI_Engineer", "Engineering_Manager", "Forward_Deployed_Engineer", "Founding_Engineer", "Senior_Software_Engineer"]) {
+  await cp(join(output, "cv", "Aws_Abdulfattah_CV.pdf"), join(output, "cv", `Aws_Abdulfattah__${role}.pdf`));
+}
 console.log(`Prepared ${projects.length} project pages and ${redirects.size} legacy redirects for ${domain}.`);
