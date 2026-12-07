@@ -4,7 +4,7 @@ Aws Abdulfattah's portfolio. The current website is the desktop and phone portfo
 
 ## Run locally
 
-Use Node.js 22 and Python 3 for the static preview.
+Use Node.js 26 and Python 3 for the static preview.
 
 ```sh
 cd site
@@ -31,6 +31,6 @@ One-time repository setup: in [Settings → Pages](https://github.com/awsdang/My
 
 The custom domain remains **awsdang.com**. The build copies the root `CNAME` into the output and adds `.nojekyll` so the `_next` assets are served. Existing project `.html` links, flat sub-project links, `cv.html`, `recruiter.html`, AI skills and old downloads continue to resolve.
 
-The earlier `index.html`, `work/`, `css/` and `js/` at the repository root are retained as legacy source. They are excluded from the Pages deployment artifact. To publish the current portfolio, use the workflow or deploy `site/out/`, never the repository root.
+To publish the portfolio, use the workflow or deploy `site/out/`, never the repository root.
 
 See [`site/README.md`](site/README.md) for the content and component map, and [`site/THIRD_PARTY_NOTICES.md`](site/THIRD_PARTY_NOTICES.md) for asset notices.
