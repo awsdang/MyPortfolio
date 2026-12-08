@@ -41,7 +41,7 @@ September 2023 - July 2024 | Remote
 
 ### HAWSR | Founder, Engineer and Team Lead
 2021 - 2024 | Baghdad, Iraq
-- Built and led a team of six and **sold approximately $60,000 in property tours**, including work for DAMAC in Baghdad. Pivoted thesis research from construction coordination to browser-based tours in response to customer demand.
+- Built and led a team of six and **sold approximately $60,000 in property tours**, including work for DAMAC in Baghdad. Pivoted the product from construction coordination to browser-based tours in response to customer demand.
 - Built the React Three Fiber viewer and Django backend; automated Revit-to-web preparation with Python and Dynamo. Handed off client work when closing the business in 2024.
 
 ### UNOPS | BIM Consultant, Anbar Reconstruction
@@ -66,8 +66,6 @@ August 2022 - August 2023 | Anbar, Iraq
 ## Education and Professional Development
 **Turing College | Certificate in AI Engineering | 2026**
 Capstone: Maaahr, an interview-practice platform extended with the OpenAI Realtime API for Arabic and English voice interviews.
-**University of Ljubljana | Graduate studies, Information Management | 2020 - 2021**
-Coursework and thesis completed remotely; degree not conferred. Thesis research became HAWSR.
 **University of Technology, Baghdad | BSc Architectural Engineering | 2012 - 2017**
 
 ## Awards and Languages

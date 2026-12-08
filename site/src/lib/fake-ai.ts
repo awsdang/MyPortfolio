@@ -15,7 +15,7 @@ export function fakeAnswer(question: string, page?: string): string {
   if (/(contact|email|reach|hire|available|availability|relocat|remote|talk|meet)/.test(q)) {
     return `Write to Aws at ${PROFILE.email}. ${PROFILE.availability}. You can also open Write to Aws from the dock or find him on LinkedIn at ${PROFILE.links.linkedin}.`;
   }
-  if (/(architect|unops|anbar|revit|building|before code|thesis)/.test(q)) {
+  if (/(architect|unops|anbar|revit|building|before code)/.test(q)) {
     return `Here's how Aws describes his move from architecture to software.\n\n${PROFILE.then}\n\n${PROFILE.between}`;
   }
   if (/(who|about|background|story|yourself|aws)\b/.test(q) && !/project|cardyiq|qi|notifyx/.test(q)) {

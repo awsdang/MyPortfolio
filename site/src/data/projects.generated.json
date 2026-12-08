@@ -1412,7 +1412,7 @@
   "name": "HAWSR",
   "category": "3D property tours",
   "tagline": "Walkable 3D property tours that open from a link. Clients explore rooms on any device, check floor plans, measure real dimensions and view the space in English, Arabic or Kurdish. Built for real estate developers, agencies and brokers selling property before a visit or before the building exists.",
-  "summary": "HAWSR began as my master's thesis: sharing 3D Revit information in the cloud so all project stakeholders could follow updates and construction changes. The thesis idea was not the product the market was ready to buy, so I pivoted to link-based property tours for real estate developers, agencies and brokers as Iraq's market boomed. I rebuilt the stack while learning by doing, and the new direction found demand in its first year. I sold and delivered tours, led a team of six and closed the business in 2024.",
+  "summary": "HAWSR began as an idea for sharing 3D Revit information in the cloud so all project stakeholders could follow updates and construction changes. That first idea was not the product the market was ready to buy, so I pivoted to link-based property tours for real estate developers, agencies and brokers as Iraq's market boomed. I rebuilt the stack while learning by doing, and the new direction found demand in its first year. I sold and delivered tours, led a team of six and closed the business in 2024.",
   "role": "Founder, engineer and team lead",
   "period": "2021 to 2024",
   "stack": [
@@ -1439,9 +1439,9 @@
   ],
   "sections": [
    {
-    "heading": "The thesis: sharing Revit information",
+    "heading": "The first idea: sharing Revit information",
     "lede": "I wanted every project stakeholder to see the same 3D information and follow changes in the cloud.",
-    "body": "I was working as an architect and learning to code when I began my master's thesis in Ljubljana. The thesis explored an automation that sent 3D models from Revit to a cloud platform, where all stakeholders could share project information and track construction changes. That was the original HAWSR idea. It addressed a real coordination problem, but it was not the product the market was ready to buy."
+    "body": "I was working as an architect and learning to code when I started exploring an automation that sent 3D models from Revit to a cloud platform, where all stakeholders could share project information and track construction changes. That was the original HAWSR idea. It addressed a real coordination problem, but it was not the product the market was ready to buy."
    },
    {
     "heading": "The pivot to property tours",
@@ -1534,27 +1534,9 @@
     "surface": "landing"
    },
    {
-    "src": "/shots/hawsr/landing/08-about.webp",
-    "width": 1600,
-    "height": 1000,
-    "title": "About HAWSR",
-    "caption": "The about page introduces the project and the team behind the first business.",
-    "source": "hawsr.com landing source, static export rendered locally, October 2026",
-    "surface": "landing"
-   },
-   {
-    "src": "/shots/hawsr/landing/09-story.webp",
-    "width": 1600,
-    "height": 1000,
-    "title": "The founding story",
-    "caption": "The page connects the thesis work to the first HAWSR business.",
-    "source": "hawsr.com landing source, static export rendered locally, October 2026",
-    "surface": "landing"
-   },
-   {
     "src": "/shots/hawsr/landing/10-pillars.webp",
     "width": 1600,
-    "height": 1000,
+    "height": 982,
     "title": "Explaining the approach",
     "caption": "Four cards describe the project, its technology and its intended contribution.",
     "source": "hawsr.com landing source, static export rendered locally, October 2026",

@@ -53,7 +53,7 @@ export const ABOUT = {
 
   path: {
     title: "How the work changed",
-    lede: "A way to save a team time grew into a thesis, a product and the work I wanted to do every day.",
+    lede: "A way to save a team time grew into a product and the work I wanted to do every day.",
     eras: [
       {
         name: "Architecture",
@@ -66,7 +66,7 @@ export const ABOUT = {
       {
         name: "Architecture and software together",
         steps: [
-          { when: "2021 to 2023", title: "HAWSR", text: "My master's thesis became HAWSR, taking Revit models into browser-based property tours. I built the product, sold about $60,000 of tours and led a team of six. The company closed in 2023.", node: "hawsr" },
+          { when: "2021 to 2023", title: "HAWSR", text: "I founded HAWSR to take Revit models into browser-based property tours. I built the product, sold about $60,000 of tours and led a team of six. The company closed in 2023.", node: "hawsr" },
           { when: "2022 to 2023", title: "UNOPS in Anbar", text: "I managed reconstruction work covering around 1,500 homes for displaced families. I wrote code at night and on weekends, and joined my first software role before the contract ended.", node: "unops" },
         ],
       },
